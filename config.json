@@ -72,6 +72,25 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "data-quality-audit",
+      "title": "Data Quality Audit",
+      "description": "Detect missing, invalid, and duplicate values in a CSV dataset",
+      "path": "assignments/data-quality-audit",
+      "dueDate": "2026-12-27",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        },
+        {
+          "name": "Club Member Dataset",
+          "file": "club-members.csv",
+          "type": "csv"
+        }
+      ]
     }
   ]
 }
